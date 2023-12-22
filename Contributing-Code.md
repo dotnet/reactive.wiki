@@ -43,7 +43,7 @@ In Visual Studio, right click on the branch icon on the lower right and select *
 For command line:
 
 ```
-git pull origin/master
+git pull origin master
 ```
 
 #### 4. Create your branch.
